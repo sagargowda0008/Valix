@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+<title>Valix | Free Fire &amp; BGMI Tournaments</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo"><img class="mark" alt="" width="40" height="34"></a>
+    <ul>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#prizes">Prizes</a></li>
+      <li><a href="#rules">Rules</a></li>
+      <li><a href="#register">Register</a></li>
+      <li><a href="#board">Live board</a></li>
+      <li><a href="#account">Account</a></li>
+      <li><a href="#slots">Teams</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="gamebar">
+  <div class="switch" role="group" aria-label="Choose your game">
+    <button type="button" data-g="ff" class="on" aria-pressed="true">Free Fire</button>
+    <button type="button" data-g="bgmi" aria-pressed="false">BGMI · Soon</button>
+  </div>
+  <div class="mswitch" id="modeSwitch" role="group" aria-label="Choose mode"></div>
+</div>
+
+<div class="page" id="home">
+<header class="hero" id="top">
+  <div class="wrap">
+    <img class="mark hero-mark" alt="Valix logo" width="164" height="140">
+    <span class="tag" id="heroTag">Season 1 &middot; Open Registration</span>
+    <h1 id="gameTitle">Valix <span>Free Fire</span> Showdown</h1>
+    <p class="lead">Community custom-room tournaments for Free Fire and BGMI. Choose your game, squad up, and fight for the title. Open to all players.</p>
+    <div class="countdown" id="countdown" hidden>
+      <span>Next match</span>
+      <b id="cdMain"></b>
+      <span id="cdSub"></span>
+    </div>
+    <a href="#register" class="btn">Register your team</a>
+    <a href="#schedule" class="btn ghost">View schedule</a>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="stat"><strong id="st-teams">15</strong><span>Max teams</span></div>
+  <div class="stat"><strong>4</strong><span>Players per squad</span></div>
+  <div class="stat"><strong id="st-days">2</strong><span>Match days</span></div>
+  <div class="stat"><strong id="st-fee">₹100</strong><span>Entry fee per team</span></div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">Join a Valix tournament in four quick steps.</p>
+    <div class="grid">
+      <div class="card"><h3>1. Register</h3><p>Pick your game and mode, then fill in your squad’s player IDs.</p></div>
+      <div class="card"><h3>2. Pay</h3><p>Pay the entry fee securely online with Cashfree.</p></div>
+      <div class="card"><h3>3. Get confirmed</h3><p>Check the Teams page for your team number and slot.</p></div>
+      <div class="card"><h3>4. Play</h3><p>Join the custom room on time and fight for the win.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="grid">
+      <a class="card quick" href="#schedule"><h3>Schedule →</h3><p>See the match days and times.</p></a>
+      <a class="card quick" href="#prizes"><h3>Prizes →</h3><p>See what you can win.</p></a>
+      <a class="card quick" href="#rules"><h3>Rules →</h3><p>Read the rules before you join.</p></a>
+      <a class="card quick" href="#slots"><h3>Teams →</h3><p>Find your team number and slot.</p></a>
+    </div>
+  </div>
+</section>
+</div>
+
+<section id="about" class="page">
+  <div class="wrap">
+    <h2>About the tournament</h2>
+    <p class="sub">Custom rooms, a points system, and a leaderboard updated after every match.</p>
+    <h3>How we keep it safe and fair</h3>
+    <div class="grid">
+      <div class="card"><h3>Who runs it</h3><p>Organised by Valix. Reach us on <a id="trustIg" href="#" target="_blank" rel="noopener">Instagram</a> or by <a id="trustMail" href="#">email</a>.</p></div>
+      <div class="card"><h3>Payments</h3><p>Payments are processed securely by Cashfree, and your slot is confirmed as soon as the payment goes through. We will never ask for your UPI PIN or password.</p></div>
+      <div class="card"><h3>Your data</h3><p>Your phone number and player IDs are used only to run the tournament. We don't sell or share them.</p></div>
+      <div class="card"><h3>Fair play</h3><p>Results and screenshots are posted after every match. Admin decisions are final and explained in the group.</p></div>
+      <div class="card"><h3>If we cancel</h3><p>Your entry carries over to the next match or is refunded. You never lose your fee because of our mistake.</p></div>
+    </div>
+    <br>
+    <div class="grid">
+      <div class="card">
+        <h3>Format</h3>
+        <p id="fmt">Battle Royale squad mode, 10 to 15 teams. Group stage on Day 1, Grand Finals on Day 2. Total points decide the winner.</p>
+      </div>
+      <div class="card">
+        <h3>Who can join</h3>
+        <p id="who">Any player with a valid Free Fire UID, account level 20 or above. Mobile players only. Teams of 4 players plus up to 1 substitute.</p>
+      </div>
+      <div class="card">
+        <h3>Where we talk</h3>
+        <p>Room codes, announcements, and results are posted on our Instagram page and sent by email.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="schedule" class="page">
+  <div class="wrap">
+    <h2>Schedule</h2>
+    <p class="sub">Times are in IST. Room IDs are shared before each match. See the Rules page for the exact timing.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Match</th><th>Day</th><th>Time</th><th>Format</th></tr>
+        </thead>
+        <tbody id="sched">
+          <tr><td>Day 1</td><td>[Date]</td><td>[Time]</td><td>Group A: 2 BR matches (up to 8 teams)</td></tr>
+          <tr><td>Day 1</td><td>[Date]</td><td>[Time]</td><td>Group B: 2 BR matches (up to 7 teams)</td></tr>
+          <tr><td>Day 2</td><td>[Date]</td><td>[Time]</td><td>Grand Finals: 6 BR matches, top 12 teams in one room</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="prizes" class="page">
+  <div class="wrap">
+    <h2>Prizes</h2>
+    <p class="sub">Rewards for each game and mode are listed below.</p>
+    <div class="card" id="prizeWinner" hidden style="max-width:520px;margin:0 auto 24px;text-align:center">
+      <h3>Winning team</h3>
+      <p class="prize">[Prize]</p>
+      <p class="sub" style="margin:12px 0 0">Only the winning team gets the prize. Runners-up do not receive a reward.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>1st place</h3>
+        <p class="prize">[Prize 1]</p>
+      </div>
+      <div class="card">
+        <h3>2nd place</h3>
+        <p class="prize">[Prize 2]</p>
+      </div>
+      <div class="card">
+        <h3>3rd place</h3>
+        <p class="prize">[Prize 3]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="rules" class="page">
+  <div class="wrap">
+    <h2>Rules</h2>
+    <p class="sub">Read these before you register. Breaking them can get your team disqualified.</p>
+    <ol class="rules">
+      <li id="r-entry"><strong>Entry &amp; slots:</strong> ₹100 per squad, paid online through Cashfree. A slot is confirmed only after payment is verified. Slots are first come, first served, and fees are non-refundable once the room is created.</li>
+      <li id="r-team"><strong>Team:</strong> 4 players plus 1 optional substitute. Every player must register with their real Free Fire UID.</li>
+      <li><strong>Device:</strong> Mobile only. PC players are banned, and emulators or tablets with a keyboard or mouse are not allowed. Anyone playing on PC is removed from the match and their entry fee is not refunded.</li>
+      <li id="r-room"><strong>Room timing:</strong> Room ID and password are shared 10 minutes before each match. Teams must join within 5 minutes of the room opening. Late teams are not added.</li>
+      <li id="r-match"><strong>Match settings:</strong> Custom room, Battle Royale squad mode. One room holds up to 12 squads. With 13 to 15 teams, the top 6 from each group move to the Grand Finals. With 12 or fewer teams, everyone plays in one room and the group stage is skipped. Maps rotate between Bermuda, Purgatory, and Kalahari. Any setting changes are announced before the match.</li>
+      <li id="r-points"><strong>Points:</strong> Placement points: 1st = 12, 2nd = 9, 3rd = 8, 4th = 7, 5th = 6, 6th = 5, 7th = 4, 8th = 3, 9th = 2, 10th to 12th = 1. Plus 1 point per kill.</li>
+      <li id="r-tie"><strong>Tie-breakers:</strong> Most booyahs, then most total kills, then best placement in the last match.</li>
+      <li><strong>Registration:</strong> Registration for each match day closes 1 hour before the match. Late payments are not accepted.</li>
+      <li><strong>Cancellations:</strong> If the organizers cancel or postpone a match, your entry carries over to the next match or is refunded. If too few squads register, the match may be postponed.</li>
+      <li><strong>Eligibility:</strong> Every player must have account level 20 or above. Players below level 20 cannot join the matches, and their entry fee is not refunded.</li>
+      <li><strong>Refunds:</strong> Entry fees are non-refundable. The only exception is when we cancel a match: then your entry carries over or is refunded. No refund is given for any violation of the rules.</li>
+      <li><strong>Fair play:</strong> No hacks, panels, mods, glitches, or exploits. No teaming, stream sniping, or sharing room codes. If any player uses a panel or hack, the whole team is disqualified and banned from playing with us in the future. Entry fees of disqualified teams are not refunded.</li>
+      <li><strong>Disconnects:</strong> A disconnect is the team’s own responsibility and the match will not be restarted. A substitute can only be swapped in between matches.</li>
+      <li><strong>Screenshots:</strong> The captain must send the result screenshot within 5 minutes after every match. Admin results are final.</li>
+      <li><strong>Disputes:</strong> Report issues in the support channel within 10 minutes of the match, with a screen recording as proof.</li>
+      <li><strong>Conduct:</strong> Respect all players and admins. Abuse, toxic chat, or fake registrations lead to removal without a refund.</li>
+      <li><strong>Admin rights:</strong> The organizers can change the schedule or rules if needed, and will announce any change in the group.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="soon" class="page" hidden>
+  <div class="wrap" style="text-align:center">
+    <span class="tag">Coming soon</span>
+    <h2>BGMI tournaments are coming soon</h2>
+    <p class="sub">The schedule, prizes, rules, and registration for BGMI will be announced here. Until then, you can join the Free Fire tournaments.</p>
+    <button type="button" class="btn" id="goFF" style="border:0;cursor:pointer;font:inherit;font-weight:700">Go to Free Fire</button>
+  </div>
+</section>
+
+<section id="board" class="page">
+  <div class="wrap">
+    <h2>Live leaderboard</h2>
+    <p class="sub" id="boardStatus">Loading...</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr id="boardHead"><th>#</th><th>Team</th><th>Kills</th><th>Points</th></tr></thead>
+        <tbody id="boardRows"></tbody>
+      </table>
+    </div>
+    <p class="sub" style="margin-top:14px">Updates every 30 seconds. Battle Royale points: placement points plus 1 per kill. Clash Squad shows wins.</p>
+  </div>
+</section>
+
+<section id="account" class="page">
+  <div class="wrap">
+    <h2>Your account</h2>
+    <p class="sub">Sign up or log in with your email. No password needed. Points have no cash value and cannot be withdrawn.</p>
+    <div class="card" id="acctOut" hidden style="max-width:560px;margin:0 auto 24px;text-align:left">
+      <h3 id="acctName"></h3>
+      <p id="acctEmail" style="margin-bottom:8px"></p>
+      <p style="margin-bottom:16px">Points: <strong id="acctPoints" style="color:var(--accent-2)">0</strong></p>
+      <button type="button" class="btn ghost" id="logoutBtn" style="cursor:pointer;font:inherit;font-weight:700">Sign out</button>
+    </div>
+    <form id="authForm" novalidate style="max-width:560px;margin:0 auto">
+      <div class="row">
+        <label>Email *<input name="aemail" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+        <div class="otpbox"><button type="button" class="btn ghost" id="aSend">Send code</button><span class="hint" id="aMsg"></span></div>
+      </div>
+      <div class="row">
+        <label>Email code *<input name="acode" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="6-digit code"></label>
+      </div>
+      <div class="row" id="signupRow" hidden>
+        <label>Your name *<input name="aname" maxlength="40" placeholder="Full name"></label>
+        <label>Phone number<input name="aphone" type="tel" inputmode="numeric" placeholder="10-digit number"></label>
+      </div>
+      <p class="err" id="aErr" role="alert"></p>
+      <button type="submit" class="btn" id="aSubmit" style="border:0;cursor:pointer;font:inherit;font-weight:700">Continue</button>
+    </form>
+  </div>
+</section>
+
+<section id="slots" class="page">
+  <div class="wrap">
+    <h2>Selected teams</h2>
+    <p class="sub" id="slotsSub">Confirmed teams with their team number and slot. Search your team name.</p>
+    <input id="slotSearch" type="search" placeholder="Search your team name" autocomplete="off" style="margin-bottom:16px;max-width:420px">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Team no.</th><th>Team name</th><th>Slot</th></tr></thead>
+        <tbody id="slotRows"></tbody>
+      </table>
+    </div>
+    <p class="sub" id="slotEmpty" style="margin-top:14px"></p>
+  </div>
+</section>
+
+<section id="register" class="page">
+  <div class="wrap">
+    <div class="register">
+      <h2>Register your squad</h2>
+      <p>Fill in the form below, then pay the entry fee securely with Cashfree. Your slot is confirmed once payment is received. Entry fees are non-refundable. Every player must be account level 20 or above.</p>
+      <p class="hint" style="margin:-8px 0 20px">Have an account? <a href="#account">Log in or sign up</a> to keep track of your points.</p>
+
+      <div class="pay">
+        <div><span>Entry fee</span><strong id="payFee">₹100 / squad</strong></div>
+      </div>
+
+      <form id="regForm" novalidate>
+        <div class="row">
+          <label>Game *
+            <select name="game" required>
+              <option value="">Select</option>
+              <option>Free Fire</option>
+              <option>BGMI</option>
+            </select>
+          </label>
+          <label>Mode *
+            <select name="mode" required></select>
+          </label>
+        </div>
+        <div class="row">
+          <label>Team name *<input name="team" required maxlength="30" autocomplete="off" placeholder="Your squad name"></label>
+          <label>Captain in-game name *<input name="captain" required maxlength="40" placeholder="Your Free Fire / BGMI name"></label>
+        </div>
+        <div class="row">
+          <label>Phone number *<input name="phone" type="tel" required inputmode="numeric" placeholder="10-digit number"></label>
+          <label>Email *<input name="email" type="email" required autocomplete="email" placeholder="Your code will be sent here"></label>
+          <div class="otpbox"><button type="button" class="btn ghost" id="sendOtp">Send code</button><span class="hint" id="otpMsg"></span></div>
+          <label>Email code *<input name="otp" required inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="6-digit code"></label>
+        </div>
+
+        <h3 id="idHead">Player UIDs</h3>
+        <div class="row">
+          <label>Player 1 ID (captain) *<input name="p1u" required inputmode="numeric" placeholder="Numbers only"></label>
+          <label>Player 2 ID *<input name="p2u" required inputmode="numeric" placeholder="Numbers only"></label>
+        </div>
+        <div class="row">
+          <label>Player 3 ID *<input name="p3u" required inputmode="numeric" placeholder="Numbers only"></label>
+          <label>Player 4 ID *<input name="p4u" required inputmode="numeric" placeholder="Numbers only"></label>
+        </div>
+        <div class="row">
+          <label>Substitute ID (optional)<input name="p5u" inputmode="numeric"></label>
+        </div>
+
+        <h3>Device</h3>
+        <div class="row">
+          <label hidden>UPI transaction ID / UTR<input name="utr" autocomplete="off" placeholder="From your UPI app after paying"></label>
+          <label hidden>Payment screenshot<input name="shot" type="file" accept="image/*"></label>
+          <label>Platform *
+            <select name="platform" required>
+              <option value="">Select</option>
+              <option>Android</option>
+              <option>iOS</option>
+            </select>
+          </label>
+        </div>
+
+        <p class="hint" hidden style="margin:0 0 12px">Optional: add your UPI transaction ID or a payment screenshot if you have one.</p>
+        <label class="check"><input type="checkbox" name="optin"> Yes, send me updates for room IDs, schedule changes, and results by email.</label>
+        <label class="check"><input type="checkbox" name="agree" id="agreeBox" required> I have read the rules and agree to follow them. *</label>
+        <p class="err" id="formErr" role="alert"></p>
+        <button type="submit" class="btn">Submit registration</button>
+      </form>
+
+      <div class="done" id="done" hidden>
+        <h3>Almost done!</h3>
+        <p>Email your details to the organizer to lock in your slot.</p>
+        <a class="btn" id="payBtn" href="#">Pay with Cashfree</a>
+        <a class="btn ghost" id="mailBtn" href="#">Email details to organizer</a>
+        <p class="hint" id="payMsg"></p>
+        <button type="button" class="btn ghost" id="copyBtn">Copy details</button>
+        <pre id="summary"></pre>
+      </div>
+
+      <div class="steps">
+        <div><b>1. Fill the form</b>Add your team details and verify your email.</div>
+        <div><b>2. Pay with Cashfree</b>Pay the entry fee securely after you submit the form.</div>
+        <div><b>3. Send details</b>Tap the email button to send your details to the organizer.</div>
+        <div><b>4. Get confirmed</b>You will get a confirmation within 24 hours.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Organised by Valix &middot; <a id="contactIg" href="#" target="_blank" rel="noopener">Instagram</a> &middot; <a id="contactMail" href="#">Email</a> &middot; <a href="#top">Back to top</a></p>
+</footer>
+
+<div class="modal" id="rulesModal" hidden role="dialog" aria-modal="true" aria-labelledby="rulesModalTitle">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h2 id="rulesModalTitle">Tournament rules</h2>
+      <button type="button" class="modal-x" id="rulesClose" aria-label="Close">&times;</button>
+    </div>
+    <div class="modal-body" id="rulesBody"></div>
+    <div class="modal-foot"><span class="hint" id="rulesHint">Scroll to the end of the rules to continue.</span> <button type="button" class="btn" id="rulesDone" disabled>I agree to the rules</button></div>
+  </div>
+</div>
+
+<a class="fab" id="fabLogin" href="#account">Log in / Sign up</a>
+
+<a class="fab" id="fab" href="#register">Register</a>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
