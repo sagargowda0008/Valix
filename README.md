@@ -20,7 +20,7 @@ Open `assets/js/app.js` and check the settings at the top:
 | Setting | What it does |
 |---|---|
 | `SHEET_URL` | Your Apps Script web app link (ends in `/exec`). Required for email codes, registrations, accounts and the live board. |
-| `CONTACT_EMAIL` | Your Gmail address, shown in the footer and contact cards. |
+| `valix.tournament@gmail.com` | Your Gmail address, shown in the footer and contact cards. |
 | `INSTAGRAM_URL` | Your Instagram page. |
 | `ORGANIZER_NAME` | Shown on the payment area. |
 | `MATCH_TIME` | Start time for the countdown, for example `"20:00"` (IST, 24-hour). |
