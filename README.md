@@ -23,8 +23,6 @@ Open `assets/js/app.js` and check the settings at the top:
 | `valix.tournament@gmail.com` | Your Gmail address, shown in the footer and contact cards. |
 | `INSTAGRAM_URL` | Your Instagram page. |
 | `ORGANIZER_NAME` | Shown on the payment area. |
-| `MATCH_TIME` | Start time for the countdown, for example `"20:00"` (IST, 24-hour). |
-| `CASHFREE_ON` | `true` when players pay through Cashfree. |
 
 Fees are set on the server in `backend/Code.gs` (the `FEES` list), not in the website.
 
